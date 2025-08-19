@@ -1,0 +1,82 @@
+{
+  "quickAccess": [
+    { "name": "Google", "url": "https://google.com", "icon": "fab fa-google", "description": "Search the web" },
+    { "name": "YouTube", "url": "https://youtube.com", "icon": "fab fa-youtube", "description": "Watch videos" },
+    { "name": "Gmail", "url": "https://gmail.com", "icon": "fas fa-envelope", "description": "Check email" },
+    { "name": "Drive", "url": "https://drive.google.com", "icon": "fab fa-google-drive", "description": "Cloud storage" },
+    { "name": "Maps", "url": "https://maps.google.com", "icon": "fas fa-map", "description": "Navigation & maps" },
+    { "name": "News", "url": "https://news.google.com", "icon": "fas fa-newspaper", "description": "Latest news" },
+    { "name": "Photos", "url": "https://photos.google.com", "icon": "fas fa-images", "description": "Photo storage" },
+    { "name": "Calendar", "url": "https://calendar.google.com", "icon": "fas fa-calendar", "description": "Schedule events" }
+  ],
+  "social": [
+    { "name": "Facebook", "url": "https://facebook.com", "icon": "fab fa-facebook", "description": "Social networking" },
+    { "name": "Twitter", "url": "https://twitter.com", "icon": "fab fa-twitter", "description": "Social media & news" },
+    { "name": "Instagram", "url": "https://instagram.com", "icon": "fab fa-instagram", "description": "Photo sharing" },
+    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "fab fa-linkedin", "description": "Professional network" },
+    { "name": "Discord", "url": "https://discord.com", "icon": "fab fa-discord", "description": "Voice & text chat" },
+    { "name": "Reddit", "url": "https://reddit.com", "icon": "fab fa-reddit", "description": "Discussion forums" },
+    { "name": "TikTok", "url": "https://tiktok.com", "icon": "fab fa-tiktok", "description": "Short videos" },
+    { "name": "Snapchat", "url": "https://snapchat.com", "icon": "fab fa-snapchat", "description": "Photo messaging" }
+  ],
+  "business": [
+    { "name": "Office 365", "url": "https://office.com", "icon": "fas fa-file-alt", "description": "Microsoft Office suite" },
+    { "name": "Teams", "url": "https://teams.microsoft.com", "icon": "fas fa-users", "description": "Video conferencing" },
+    { "name": "Slack", "url": "https://slack.com", "icon": "fab fa-slack", "description": "Team communication" },
+    { "name": "Zoom", "url": "https://zoom.us", "icon": "fas fa-video", "description": "Video meetings" },
+    { "name": "OneDrive", "url": "https://onedrive.com", "icon": "fas fa-cloud", "description": "Cloud storage" },
+    { "name": "Dropbox", "url": "https://dropbox.com", "icon": "fab fa-dropbox", "description": "File sharing" },
+    { "name": "Trello", "url": "https://trello.com", "icon": "fab fa-trello", "description": "Project management" },
+    { "name": "Notion", "url": "https://notion.so", "icon": "fas fa-sticky-note", "description": "All-in-one workspace" }
+  ],
+  "learning": [
+    { "name": "GitHub", "url": "https://github.com", "icon": "fab fa-github", "description": "Code repositories" },
+    { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "fab fa-stack-overflow", "description": "Programming Q&A" },
+    { "name": "Wikipedia", "url": "https://wikipedia.org", "icon": "fab fa-wikipedia-w", "description": "Free encyclopedia" },
+    { "name": "Khan Academy", "url": "https://khanacademy.org", "icon": "fas fa-book", "description": "Free online courses" },
+    { "name": "Coursera", "url": "https://coursera.org", "icon": "fas fa-university", "description": "University courses" },
+    { "name": "Udemy", "url": "https://udemy.com", "icon": "fas fa-play-circle", "description": "Online learning" },
+    { "name": "CodePen", "url": "https://codepen.io", "icon": "fab fa-codepen", "description": "Code playground" },
+    { "name": "MDN", "url": "https://developer.mozilla.org", "icon": "fab fa-firefox", "description": "Web development docs" }
+  ],
+  "tools": [
+    { "name": "Translate", "url": "https://translate.google.com", "icon": "fas fa-language", "description": "Language translation" },
+    { "name": "Calculator", "url": "https://calculator.net", "icon": "fas fa-calculator", "description": "Online calculator" },
+    { "name": "Password Mgr", "url": "https://passwords.google.com", "icon": "fas fa-key", "description": "Manage passwords" },
+    { "name": "Weather", "url": "https://weather.com", "icon": "fas fa-cloud-sun", "description": "Weather forecast" },
+    { "name": "Timer", "url": "https://timer.google.com", "icon": "fas fa-clock", "description": "Set timers" },
+    { "name": "Keep Notes", "url": "https://keep.google.com", "icon": "fas fa-sticky-note", "description": "Quick notes" },
+    { "name": "Docs", "url": "https://docs.google.com", "icon": "fas fa-file-word", "description": "Document editor" },
+    { "name": "Sheets", "url": "https://sheets.google.com", "icon": "fas fa-table", "description": "Spreadsheet editor" }
+  ],
+  "entertainment": [
+    { "name": "Netflix", "url": "https://netflix.com", "icon": "fab fa-netflix", "description": "Stream movies & shows" },
+    { "name": "Spotify", "url": "https://spotify.com", "icon": "fab fa-spotify", "description": "Music streaming" },
+    { "name": "YouTube Music", "url": "https://music.youtube.com", "icon": "fab fa-youtube", "description": "Music videos" },
+    { "name": "Twitch", "url": "https://twitch.tv", "icon": "fab fa-twitch", "description": "Live streaming" },
+    { "name": "Prime Video", "url": "https://primevideo.com", "icon": "fas fa-tv", "description": "Amazon streaming" },
+    { "name": "Hulu", "url": "https://hulu.com", "icon": "fas fa-play", "description": "TV & movies" },
+    { "name": "Disney+", "url": "https://disneyplus.com", "icon": "fas fa-magic", "description": "Disney content" },
+    { "name": "Amazon", "url": "https://amazon.com", "icon": "fab fa-amazon", "description": "Online shopping" }
+  ],
+  "automotive": [
+    { "name": "VIN Lookup", "url": "https://www.nhtsa.gov/vin-decoder", "icon": "fas fa-search", "description": "Vehicle identification" },
+    { "name": "CARB", "url": "https://ww2.arb.ca.gov", "icon": "fas fa-leaf", "description": "CA emissions board" },
+    { "name": "DMV CA", "url": "https://www.dmv.ca.gov", "icon": "fas fa-id-card", "description": "CA motor vehicles" },
+    { "name": "Smog Check", "url": "https://www.bar.ca.gov", "icon": "fas fa-clipboard-check", "description": "CA emissions testing" },
+    { "name": "KBB", "url": "https://www.kbb.com", "icon": "fas fa-dollar-sign", "description": "Vehicle values" },
+    { "name": "AutoTrader", "url": "https://www.autotrader.com", "icon": "fas fa-car", "description": "Buy & sell cars" },
+    { "name": "Cars.com", "url": "https://www.cars.com", "icon": "fas fa-shopping-cart", "description": "Car marketplace" },
+    { "name": "Recall Check", "url": "https://www.nhtsa.gov/recalls", "icon": "fas fa-exclamation-triangle", "description": "Vehicle recalls" }
+  ],
+  "ai": [
+    { "name": "ChatGPT", "url": "https://chat.openai.com", "icon": "fas fa-comments", "description": "AI conversation" },
+    { "name": "Claude", "url": "https://claude.ai", "icon": "fas fa-robot", "description": "Anthropic AI assistant" },
+    { "name": "Gemini", "url": "https://gemini.google.com", "icon": "fab fa-google", "description": "Google AI" },
+    { "name": "Copilot", "url": "https://copilot.microsoft.com", "icon": "fab fa-microsoft", "description": "Microsoft AI" },
+    { "name": "Perplexity", "url": "https://perplexity.ai", "icon": "fas fa-question-circle", "description": "AI search engine" },
+    { "name": "Midjourney", "url": "https://midjourney.com", "icon": "fas fa-palette", "description": "AI art generation" },
+    { "name": "DALL-E", "url": "https://labs.openai.com", "icon": "fas fa-image", "description": "AI image creation" },
+    { "name": "Hugging Face", "url": "https://huggingface.co", "icon": "fas fa-heart", "description": "AI model hub" }
+  ]
+}
